@@ -1,0 +1,89 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A0612"/>
+      <stop offset="0.48" stop-color="#140820"/>
+      <stop offset="1" stop-color="#1B0929"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 402) rotate(90) scale(210)">
+      <stop stop-color="#FF33FF" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#FF66CC" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#FF33FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 118) rotate(135) scale(390 250)">
+      <stop stop-color="#00FBFB" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#00FBFB" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="magentaBlur" x="-60" y="-60" width="1320" height="750" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="scanlines" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="3" fill="#000000" fill-opacity="0"/>
+      <rect y="3" width="6" height="3" fill="#000000" fill-opacity="0.22"/>
+    </pattern>
+    <pattern id="grid" width="64" height="52" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V52" stroke="#FFABF3" stroke-opacity="0.27" stroke-width="1"/>
+      <path d="M0 0V52" stroke="#00FBFB" stroke-opacity="0.2" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#cyanGlow)"/>
+  <rect x="570" y="180" width="410" height="410" rx="205" fill="url(#sunGlow)" filter="url(#magentaBlur)"/>
+
+  <g opacity="0.38">
+    <path d="M0 548L170 444L318 510L484 390L650 492L820 350L990 468L1200 548" stroke="#FFABF3" stroke-width="2"/>
+    <path d="M0 548L210 472L410 526L590 430L790 532L1010 450L1200 548" stroke="#00FBFB" stroke-width="1.4" stroke-dasharray="8 12"/>
+  </g>
+
+  <g transform="translate(0 398)">
+    <path d="M-180 232L220 0H980L1380 232H-180Z" fill="url(#grid)" opacity="0.9"/>
+    <path d="M-180 232L220 0H980L1380 232" stroke="#00FBFB" stroke-opacity="0.2"/>
+    <path d="M0 232H1200" stroke="#0A0612" stroke-width="64"/>
+  </g>
+
+  <g transform="translate(760 285)">
+    <circle cx="0" cy="0" r="158" fill="#FF33FF" fill-opacity="0.2"/>
+    <circle cx="0" cy="0" r="132" fill="#FF33FF" fill-opacity="0.38" stroke="#FFABF3" stroke-opacity="0.75" stroke-width="2"/>
+    <g>
+      <rect x="-132" y="54" width="264" height="9" fill="#0A0612"/>
+      <rect x="-132" y="76" width="264" height="13" fill="#0A0612"/>
+      <rect x="-132" y="102" width="264" height="18" fill="#0A0612"/>
+      <rect x="-132" y="134" width="264" height="26" fill="#0A0612"/>
+    </g>
+  </g>
+
+  <rect x="42" y="42" width="1116" height="546" stroke="#FFABF3" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M42 116H1158" stroke="#00FBFB" stroke-opacity="0.18"/>
+  <path d="M118 42V588" stroke="#00FBFB" stroke-opacity="0.14"/>
+
+  <g stroke-width="4" stroke-linecap="square">
+    <path d="M72 82H146M72 82V156" stroke="#00FBFB" stroke-opacity="0.7"/>
+    <path d="M1128 82H1054M1128 82V156" stroke="#FFABF3" stroke-opacity="0.7"/>
+    <path d="M72 548H146M72 548V474" stroke="#FFABF3" stroke-opacity="0.55"/>
+    <path d="M1128 548H1054M1128 548V474" stroke="#00FBFB" stroke-opacity="0.55"/>
+  </g>
+
+  <text x="154" y="92" fill="#00FBFB" font-family="'JetBrains Mono', 'Space Mono', monospace" font-size="22" font-weight="700" letter-spacing="6">SYSTEM ONLINE - PORTFOLIO v2.026</text>
+  <text x="154" y="158" fill="#D1BCFF" fill-opacity="0.72" font-family="'JetBrains Mono', monospace" font-size="23" letter-spacing="5">NICOLAS AMORIM // DEV_MODE</text>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="132" font-weight="900">
+    <text x="139" y="296" fill="#00FBFB" fill-opacity="0.72">Nicolas</text>
+    <text x="153" y="296" fill="#FF33FF" fill-opacity="0.68">Nicolas</text>
+    <text x="146" y="296" fill="#FFFFFF">Nicolas</text>
+    <text x="139" y="420" fill="#00FBFB" fill-opacity="0.55">Amorim</text>
+    <text x="153" y="420" fill="#FF33FF" fill-opacity="0.7">Amorim</text>
+    <text x="146" y="420" fill="#FFABF3">Amorim</text>
+  </g>
+
+  <text x="154" y="475" fill="#00FBFB" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="5">SHOPIFY DEVELOPER</text>
+  <text x="154" y="520" fill="#FFFFFF" fill-opacity="0.92" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="6">&amp; FRONT-END ENGINEER</text>
+
+  <g font-family="'JetBrains Mono', monospace" font-size="19" letter-spacing="1">
+    <text x="154" y="562" fill="#BDB3C8">React . Liquid . TypeScript . Performance</text>
+    <text x="732" y="562" fill="#FFABF3">portfolio.perejon.com.br</text>
+  </g>
+
+  <rect width="1200" height="630" fill="url(#scanlines)" opacity="0.9"/>
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="34"/>
+</svg>
